@@ -52,5 +52,6 @@ else begin
 end
 
 
-
+initial begin
+$monitor("D=%b , clk=%b , load=%b , en=%b , q=%b",D ,clk ,load ,en ,q);
 endmodule
